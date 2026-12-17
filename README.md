@@ -36,7 +36,7 @@ Trends.png
 - `notebooks/`: data preparation notebook
 
 ## Data
-Source: ADD YOUR SOURCE HERE. Figures are consolidated, in ₹ crore.
+Source: Source: Screener.in (consolidated financials for TCS and Infosys), FY 2016-17 to FY 2025-26. Figures are consolidated, in ₹ crore.
 
 ## How to open
 Download `dashboard/Financial_Overview.pbix` and open it in Power BI Desktop, or view the PDF in the same folder.
