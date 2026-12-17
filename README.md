@@ -23,9 +23,11 @@ Trends.png
 - TCS's dividend payout swings widely (35% to 100%), while Infosys's is steadier (41% to 73%).
 
 ## Tools used
-- Power BI (dashboard design, slicers, KPI cards, line and column charts)
-- DAX (measures for latest sales, net profit, net margin and sales CAGR)
 - Excel / CSV (source data)
+- Python (Pandas, Matplotlib) in Jupyter, for reshaping and cleaning the data
+- DAX (measures for latest sales, net profit, net margin and sales CAGR)
+- Power BI (dashboard design, slicers, KPI cards, line and column charts)
+
 
 ## Project structure
 - `dashboard/`: Power BI report (`.pbix`) and PDF export
